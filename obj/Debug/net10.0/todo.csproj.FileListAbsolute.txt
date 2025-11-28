@@ -1,0 +1,14 @@
+/Users/semihkartal/Desktop/denemler/todo/bin/Debug/net10.0/todo
+/Users/semihkartal/Desktop/denemler/todo/bin/Debug/net10.0/todo.deps.json
+/Users/semihkartal/Desktop/denemler/todo/bin/Debug/net10.0/todo.runtimeconfig.json
+/Users/semihkartal/Desktop/denemler/todo/bin/Debug/net10.0/todo.dll
+/Users/semihkartal/Desktop/denemler/todo/bin/Debug/net10.0/todo.pdb
+/Users/semihkartal/Desktop/denemler/todo/obj/Debug/net10.0/todo.GeneratedMSBuildEditorConfig.editorconfig
+/Users/semihkartal/Desktop/denemler/todo/obj/Debug/net10.0/todo.AssemblyInfoInputs.cache
+/Users/semihkartal/Desktop/denemler/todo/obj/Debug/net10.0/todo.AssemblyInfo.cs
+/Users/semihkartal/Desktop/denemler/todo/obj/Debug/net10.0/todo.csproj.CoreCompileInputs.cache
+/Users/semihkartal/Desktop/denemler/todo/obj/Debug/net10.0/todo.dll
+/Users/semihkartal/Desktop/denemler/todo/obj/Debug/net10.0/refint/todo.dll
+/Users/semihkartal/Desktop/denemler/todo/obj/Debug/net10.0/todo.pdb
+/Users/semihkartal/Desktop/denemler/todo/obj/Debug/net10.0/todo.genruntimeconfig.cache
+/Users/semihkartal/Desktop/denemler/todo/obj/Debug/net10.0/ref/todo.dll
